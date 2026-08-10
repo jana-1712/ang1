@@ -1,0 +1,48 @@
+.hero-section {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  padding: 70px 0;
+}
+
+.min-vh-75 {
+  min-height: 70vh;
+}
+
+.hero-card {
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.hero-card h2 {
+  font-weight: 700;
+}
+
+.features-section {
+  background: white;
+}
+
+.feature-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #0d6efd;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
